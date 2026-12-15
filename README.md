@@ -1,0 +1,7 @@
+# Defensa doctoral — entrega pública
+
+José Vicente Ordóñez Yaguache · Universidad de Santiago de Compostela.
+
+[Presentación](https://josevicente1980.github.io/defensa-doctoral-publica/defensa.html) · [Galería de originales](https://josevicente1980.github.io/defensa-doctoral-publica/recursos.html)
+
+Versión de trabajo autorizada para acceso público. 42 diapositivas y 50 minutos planificados; revisión integral y ensayo pendientes. Incluye 12 figuras/mapas y 20 tablas originales con sus fuentes. Las notas del presentador y los documentos internos no se distribuyen aquí. El proyecto fuente y su trazabilidad se conservan en el repositorio privado del autor.
