@@ -1,8 +1,8 @@
 {
-  "commit_fuente": "4d302ee05387be35d8e750dd523cfd754e6d3ed2",
+  "commit_fuente": "27dea2e4ac130bf9ca21a3e603d0ec3bbcb19385",
   "archivos_sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "defensa.html": "86acf944c940798ea2b3268460ef025e3616c8b33e93643098b8dde6b7a82ff0",
+    "defensa.html": "8da6b3ae96ad9776b652d91c557640e90c9e2d21597c072b33a276978af389db",
     "index.html": "7ba9259f20cdf819543ddcc192da5c4583b5e585d9000fcd76a8906611b42ff0",
     "README.md": "ee7d9bc5a0cdc94f1919b4afe708fd5af2d33ee9ce4dd21696a195b8ab3402b3",
     "recursos.html": "21ac4449c9dfcdd2a2ffcedbdee7de7f3b374efaf49da5d965cdfc0bb74d97f8",
@@ -61,7 +61,7 @@
     "site_libs/revealjs/dist/reveal.esm.js.map": "90adea032036c83a920ab63a61e58788e25ac838010136d4ecf39edbef950abe",
     "site_libs/revealjs/dist/reveal.js": "9736bf3d8918e391e8c07c85c53773800d4004dc25f948916e319ca371ca881a",
     "site_libs/revealjs/dist/reveal.js.map": "ba6170f0af229fc9c9ed3606d9ebff11f6dd97e39e7e00607aed9aa0b8ebf237",
-    "site_libs/revealjs/dist/theme/quarto-eda742108082c0c4988bbacce5d93e0c.css": "d6eb1444643c77317c68a88d65e97a462c6d1cab4ed4eeedb56e4b848278c02f",
+    "site_libs/revealjs/dist/theme/quarto-8a0d4aa9d3bfc552ad9c497f012cff91.css": "3b2e3bc5ef0da56ad9ddc1a8e54494688bd2a5de1c6564bea76729a43233f383",
     "site_libs/revealjs/dist/theme/fonts/league-gothic/league-gothic.css": "82d18a3cfbde189aefc749cc31d314681e7a41f064141d33ec6687f6fc57223d",
     "site_libs/revealjs/dist/theme/fonts/league-gothic/league-gothic.eot": "8802c66a5594beb2420c8fdb9b0ba87088ff102ca71c819b37e53d4670c93ec8",
     "site_libs/revealjs/dist/theme/fonts/league-gothic/league-gothic.ttf": "38fcc72133411c61e3194afe3a11e64ae268c00d403a87cf3c66a5c07e2d9413",
