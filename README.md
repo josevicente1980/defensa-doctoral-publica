@@ -1,4 +1,4 @@
-# Defensa doctoral — entrega pública
+# Defensa doctoral 2027 — entrega pública
 
 **[ABRIR LA PRESENTACIÓN — acceso público sin iniciar sesión](https://josevicente1980.github.io/defensa-doctoral-publica/defensa.html)**
 
@@ -8,4 +8,4 @@ José Vicente Ordóñez Yaguache · Universidad de Santiago de Compostela.
 
 [Presentación](https://josevicente1980.github.io/defensa-doctoral-publica/defensa.html) · [Galería de originales](https://josevicente1980.github.io/defensa-doctoral-publica/recursos.html)
 
-Versión de trabajo autorizada para acceso público. 42 diapositivas y 50 minutos planificados; revisión integral y ensayo pendientes. Incluye 12 figuras/mapas y 20 tablas originales con sus fuentes. Las notas del presentador y los documentos internos no se distribuyen aquí. El proyecto fuente y su trazabilidad se conservan en el repositorio privado del autor.
+Defensa prevista en 2027, con datos ESPAC 2022. Versión de trabajo autorizada para acceso público. 42 diapositivas y 50 minutos planificados; revisión integral y ensayo pendientes. Incluye 12 figuras/mapas y 20 tablas originales con sus fuentes. Las notas del presentador y los documentos internos no se distribuyen aquí. El proyecto fuente y su trazabilidad se conservan en el repositorio privado del autor.

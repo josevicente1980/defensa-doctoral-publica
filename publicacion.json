@@ -1,11 +1,11 @@
 {
-  "commit_fuente": "27dea2e4ac130bf9ca21a3e603d0ec3bbcb19385",
+  "commit_fuente": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0",
   "archivos_sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "defensa.html": "8da6b3ae96ad9776b652d91c557640e90c9e2d21597c072b33a276978af389db",
-    "index.html": "7ba9259f20cdf819543ddcc192da5c4583b5e585d9000fcd76a8906611b42ff0",
-    "README.md": "ee7d9bc5a0cdc94f1919b4afe708fd5af2d33ee9ce4dd21696a195b8ab3402b3",
-    "recursos.html": "21ac4449c9dfcdd2a2ffcedbdee7de7f3b374efaf49da5d965cdfc0bb74d97f8",
+    "defensa.html": "437981cbdeb787f6410537c26fdfad76c95bffe14f6d857da76e5ca5a0ae9e6f",
+    "index.html": "6b876289990e338ef8a566ee2cfa19744387f8a8f3c8951878a6dff5c5842856",
+    "README.md": "351fd4d14920f0b9ae8e8d17368f8df904effffce3ec5690b8d3e96b0fa540a6",
+    "recursos.html": "07bcdc9640f711d385b84b090e5dd91003a6d89e43bccc050680f2c4bb99a7a6",
     "recursos/marca/usc-azul.png": "79a4e91faca2c564b03735241fdee38e114de30bbf03d367251ac64fcf9f23aa",
     "recursos/tesis/figura-3-6.png": "a70910cd262b276618ed58239f5f0e896ce18f25433ace84b1523525d87b999d",
     "recursos/tesis/figura-6-11.png": "1be08dc2948d029c012c1cd8ccbc97d58815afefff2bf35d3c245b6aab6fac68",
