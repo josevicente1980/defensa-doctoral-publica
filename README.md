@@ -1,5 +1,9 @@
 # Defensa doctoral — entrega pública
 
+**[ABRIR LA PRESENTACIÓN — acceso público sin iniciar sesión](https://josevicente1980.github.io/defensa-doctoral-publica/defensa.html)**
+
+Desde GitHub: pestaña **Code** → este README → **ABRIR LA PRESENTACIÓN**. También puedes usar el enlace web de la sección **About** del repositorio.
+
 José Vicente Ordóñez Yaguache · Universidad de Santiago de Compostela.
 
 [Presentación](https://josevicente1980.github.io/defensa-doctoral-publica/defensa.html) · [Galería de originales](https://josevicente1980.github.io/defensa-doctoral-publica/recursos.html)
