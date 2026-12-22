@@ -1,11 +1,10 @@
 {
-  "commit_fuente": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0",
   "archivos_sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "defensa.html": "437981cbdeb787f6410537c26fdfad76c95bffe14f6d857da76e5ca5a0ae9e6f",
-    "index.html": "6b876289990e338ef8a566ee2cfa19744387f8a8f3c8951878a6dff5c5842856",
-    "README.md": "351fd4d14920f0b9ae8e8d17368f8df904effffce3ec5690b8d3e96b0fa540a6",
-    "recursos.html": "07bcdc9640f711d385b84b090e5dd91003a6d89e43bccc050680f2c4bb99a7a6",
+    "defensa.html": "26617edfaa795e8c58e9459493d5bd8bc8b7d7679241cf9e626803dfdc7df39f",
+    "index.html": "ee78b4e9190b4502d9a2eef7979aaaca65afc8a62f246186c764d9f48d76c690",
+    "README.md": "5c23f7cb95ab7f7ba0d22b682781ef4f0c2e3d0eb4a3fefcb6273867e77c73f7",
+    "recursos.html": "2cbe51a35dbf3dbea9ceff17e87dd4a58074ef2975f4cb27d9925b2faab6535a",
     "recursos/marca/usc-azul.png": "79a4e91faca2c564b03735241fdee38e114de30bbf03d367251ac64fcf9f23aa",
     "recursos/tesis/figura-3-6.png": "a70910cd262b276618ed58239f5f0e896ce18f25433ace84b1523525d87b999d",
     "recursos/tesis/figura-6-11.png": "1be08dc2948d029c012c1cd8ccbc97d58815afefff2bf35d3c245b6aab6fac68",
@@ -118,5 +117,14 @@
     "site_libs/revealjs/plugin/zoom/plugin.js": "01826f83b492ebe3ef90f78964218c31c6ab3d864f8f66d2f0b941bc0de35475",
     "site_libs/revealjs/plugin/zoom/zoom.esm.js": "f33afcee9351a8273d98caa6aa81d9f9fb2e65a79b23bb46b48e2d59c6d25930",
     "site_libs/revealjs/plugin/zoom/zoom.js": "a46ab0fcab035e80f7838658365085f8761c57a4b806115323f4de0e37b23296"
-  }
+  },
+  "commit_fuente_base": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0",
+  "revision_defensa": {
+    "fecha": "2026-12-22",
+    "principales": 46,
+    "anexos": 2,
+    "fuente_version_sha256": "13b52f3bd850c84dfb5bc0f7752a1cbcf2f0eeb15de316ec088026bd1e149a00",
+    "nota": "Commit fuente corresponde a la versión base; revisión compilada autorizada, notas del presentador excluidas."
+  },
+  "commit_fuente": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0"
 }
