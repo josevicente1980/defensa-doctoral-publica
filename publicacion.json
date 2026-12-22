@@ -1,7 +1,7 @@
 {
   "archivos_sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "defensa.html": "b355227b4323e213c4f59fff40528e9b297d938bff712e761b0729b76eb31567",
+    "defensa.html": "941148fc177d66cf891a38786a272afcfb33d8b47c0693a751895b5291a994f1",
     "index.html": "ee78b4e9190b4502d9a2eef7979aaaca65afc8a62f246186c764d9f48d76c690",
     "README.md": "5c23f7cb95ab7f7ba0d22b682781ef4f0c2e3d0eb4a3fefcb6273867e77c73f7",
     "recursos.html": "2cbe51a35dbf3dbea9ceff17e87dd4a58074ef2975f4cb27d9925b2faab6535a",
@@ -123,8 +123,8 @@
     "fecha": "2026-12-22",
     "principales": 46,
     "anexos": 2,
-    "fuente_version_sha256": "f62fa1ec90fdfe4aa67f6e2696ac3e0ecc1ff2a6c958ba561f3271c38f6d695e",
-    "nota": "Commit fuente corresponde a la versión base; revisión compilada autorizada, notas del presentador excluidas.",
+    "fuente_version_sha256": "778aed8d08bebd9fc9a8f6247009e2b26e59c34c15e49d6853a9cd0b2671714b",
+    "nota": "Revisión compilada autorizada durante el ensayo: láminas 2, 20 y 35; resultados y demás láminas intactos. Notas del presentador excluidas.",
     "precision": "Correcciones de redacción metodológica en diapositivas 17, 24 y 28; resultados intactos."
   },
   "commit_fuente": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0"
