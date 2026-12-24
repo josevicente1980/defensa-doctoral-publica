@@ -1,7 +1,7 @@
 {
   "archivos_sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "defensa.html": "53ef4c69d22e6ff79d2c5a9d98403d8d93f58b6fd0b263825a8d16e8f4888d24",
+    "defensa.html": "a5951af20640f1271964fa8a054ac82960f45e8d4e9d165752cca5f80af9cdf6",
     "index.html": "d39a8c89c037418e268141a110315033c6ed39b303f9f7391874b084d44aa55e",
     "README.md": "e5ce0b8ccc378569ab98c9c182a6a8149cc6ba26689663da25f04b16e7cace6b",
     "recursos.html": "0a4334a60b8902cac360be9627a92f2f18d407c8f90dcbd61ab02ea186b9cb46",
@@ -133,7 +133,7 @@
     "nota_editorial": "Portada: recorte visual de la figura 6.15 con matriz cromática idéntica para mapa y escala; la figura original se conserva en el cuerpo. Estilos de cartas, tablas y barras armonizados con azul USC. Se mantienen las 45 secciones internas y todos los resultados.",
     "nota_figuras": "11 láminas de gráficos/mapas/tablas ampliadas sin cambiar los originales, conservando cuadrícula, coordenadas, norte, escala de distancia, leyendas, ejes, valores e intervalos. Créditos fuente visibles y ampliación de figura original completa con clic. Portada y otras 34 láminas sin cambios.",
     "nota_espacios": "28 láminas de texto con distribuciones adaptadas según contenido: hallazgo principal, pares con síntesis inferior, filas, objetivos, pasos y ecuaciones. Sin añadir contenido, cambiar datos, títulos, secuencia, portada ni figuras.",
-    "nota_cierre": "Lámina 47 de agradecimiento y diálogo con el tribunal; lámina 46 reserva la agenda futura. Numeración actualizada y contenido científico preservado."
+    "nota_cierre": "Lámina 47 de agradecimiento con composición centrada; se eliminó el panel de diálogo por instrucción de José. Resto idéntico y guion oral vigente."
   },
   "commit_fuente": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0"
 }
