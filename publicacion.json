@@ -1,7 +1,7 @@
 {
   "archivos_sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "defensa.html": "d435d970eeb844ff4a9b3a5605b9922e79a78b53faaa43882203400a245af88f",
+    "defensa.html": "072d9d6f8eb187af3ff57dfc94391d47b209ba5ae6f2388c5e89b6d71a476c7a",
     "index.html": "db0cb5af4d73ab8298ce50cdbf06520a7bbe8817166ac8f7430c303a18345bd5",
     "README.md": "b399f8e711874c84876e4b123e4fdbcbe35dd25724ea3a2c680c5bd9834ed10c",
     "recursos.html": "bc7178823ed6674ce35791697a87daaa2589bcada7f37f2858773112c38113e0",
@@ -129,7 +129,8 @@
     "nota_portada": "Portada Ecuador agropecuario elegida por José; figura 6.15 original, fondo blanco, sin gráfico decorativo. 45 láminas restantes intactas.",
     "commit_portada_anterior": "1d85ce78d0189d14505de5182139b62bfd46ed32",
     "nota_identidad": "Diseño editorial blanco y carbón, acento azul muestreado del logotipo USC original, con mapas científicos de colores intactos. No se modifica el contenido de ninguna lámina ni el guion.",
-    "azul_muestreado_logo": "#014289"
+    "azul_muestreado_logo": "#014289",
+    "nota_editorial": "Portada: recorte visual de la figura 6.15 con matriz cromática idéntica para mapa y escala; la figura original se conserva en el cuerpo. Estilos de cartas, tablas y barras armonizados con azul USC. Se mantienen las 45 secciones internas y todos los resultados."
   },
   "commit_fuente": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0"
 }
