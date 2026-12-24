@@ -1,10 +1,10 @@
 {
   "archivos_sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "defensa.html": "affa86d52f46861aea60c7ef220393aa5c6d1aa421a474ce03406ead6d50958d",
-    "index.html": "db0cb5af4d73ab8298ce50cdbf06520a7bbe8817166ac8f7430c303a18345bd5",
-    "README.md": "b399f8e711874c84876e4b123e4fdbcbe35dd25724ea3a2c680c5bd9834ed10c",
-    "recursos.html": "bc7178823ed6674ce35791697a87daaa2589bcada7f37f2858773112c38113e0",
+    "defensa.html": "53ef4c69d22e6ff79d2c5a9d98403d8d93f58b6fd0b263825a8d16e8f4888d24",
+    "index.html": "d39a8c89c037418e268141a110315033c6ed39b303f9f7391874b084d44aa55e",
+    "README.md": "e5ce0b8ccc378569ab98c9c182a6a8149cc6ba26689663da25f04b16e7cace6b",
+    "recursos.html": "0a4334a60b8902cac360be9627a92f2f18d407c8f90dcbd61ab02ea186b9cb46",
     "recursos/marca/usc-azul.png": "79a4e91faca2c564b03735241fdee38e114de30bbf03d367251ac64fcf9f23aa",
     "recursos/tesis/figura-3-6.png": "a70910cd262b276618ed58239f5f0e896ce18f25433ace84b1523525d87b999d",
     "recursos/tesis/figura-6-11.png": "1be08dc2948d029c012c1cd8ccbc97d58815afefff2bf35d3c245b6aab6fac68",
@@ -121,7 +121,7 @@
   "commit_fuente_base": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0",
   "revision_defensa": {
     "fecha": "2026-12-24",
-    "principales": 46,
+    "principales": 47,
     "anexos": 0,
     "commit_publico_anterior": "aba7a705944c419956001306bc06994d6f2df6a4",
     "fuente_version_sha256": "fd272dcfbc7fbe19f1e39dfa7d41442edcf557a541eac495969e9e745fedb895",
@@ -132,7 +132,8 @@
     "azul_muestreado_logo": "#014289",
     "nota_editorial": "Portada: recorte visual de la figura 6.15 con matriz cromática idéntica para mapa y escala; la figura original se conserva en el cuerpo. Estilos de cartas, tablas y barras armonizados con azul USC. Se mantienen las 45 secciones internas y todos los resultados.",
     "nota_figuras": "11 láminas de gráficos/mapas/tablas ampliadas sin cambiar los originales, conservando cuadrícula, coordenadas, norte, escala de distancia, leyendas, ejes, valores e intervalos. Créditos fuente visibles y ampliación de figura original completa con clic. Portada y otras 34 láminas sin cambios.",
-    "nota_espacios": "28 láminas de texto con distribuciones adaptadas según contenido: hallazgo principal, pares con síntesis inferior, filas, objetivos, pasos y ecuaciones. Sin añadir contenido, cambiar datos, títulos, secuencia, portada ni figuras."
+    "nota_espacios": "28 láminas de texto con distribuciones adaptadas según contenido: hallazgo principal, pares con síntesis inferior, filas, objetivos, pasos y ecuaciones. Sin añadir contenido, cambiar datos, títulos, secuencia, portada ni figuras.",
+    "nota_cierre": "Lámina 47 de agradecimiento y diálogo con el tribunal; lámina 46 reserva la agenda futura. Numeración actualizada y contenido científico preservado."
   },
   "commit_fuente": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0"
 }
