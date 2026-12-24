@@ -1,7 +1,7 @@
 {
   "archivos_sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "defensa.html": "6c710e7b08351c2e0d937253afa4131b165cf820301912f833578fcbbee4d75e",
+    "defensa.html": "d435d970eeb844ff4a9b3a5605b9922e79a78b53faaa43882203400a245af88f",
     "index.html": "db0cb5af4d73ab8298ce50cdbf06520a7bbe8817166ac8f7430c303a18345bd5",
     "README.md": "b399f8e711874c84876e4b123e4fdbcbe35dd25724ea3a2c680c5bd9834ed10c",
     "recursos.html": "bc7178823ed6674ce35791697a87daaa2589bcada7f37f2858773112c38113e0",
@@ -127,7 +127,9 @@
     "fuente_version_sha256": "fd272dcfbc7fbe19f1e39dfa7d41442edcf557a541eac495969e9e745fedb895",
     "nota": "Portada editorial y evidencia integrada; 10 anexos convertidos en láminas de cuerpo y 4 fusionados con su evidencia equivalente ya mostrada. No se reestimaron resultados ni se publicó el guion privado. Conserva los originales en la galería.",
     "nota_portada": "Portada Ecuador agropecuario elegida por José; figura 6.15 original, fondo blanco, sin gráfico decorativo. 45 láminas restantes intactas.",
-    "commit_portada_anterior": "1d85ce78d0189d14505de5182139b62bfd46ed32"
+    "commit_portada_anterior": "1d85ce78d0189d14505de5182139b62bfd46ed32",
+    "nota_identidad": "Diseño editorial blanco y carbón, acento azul muestreado del logotipo USC original, con mapas científicos de colores intactos. No se modifica el contenido de ninguna lámina ni el guion.",
+    "azul_muestreado_logo": "#014289"
   },
   "commit_fuente": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0"
 }
