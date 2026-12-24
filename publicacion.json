@@ -1,10 +1,10 @@
 {
   "archivos_sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "defensa.html": "bdfebce0d3323cf341b1e73f8de11a69dc91a3ec6f3ea28817946a9613513e6d",
-    "index.html": "ee78b4e9190b4502d9a2eef7979aaaca65afc8a62f246186c764d9f48d76c690",
-    "README.md": "5c23f7cb95ab7f7ba0d22b682781ef4f0c2e3d0eb4a3fefcb6273867e77c73f7",
-    "recursos.html": "2cbe51a35dbf3dbea9ceff17e87dd4a58074ef2975f4cb27d9925b2faab6535a",
+    "defensa.html": "fd272dcfbc7fbe19f1e39dfa7d41442edcf557a541eac495969e9e745fedb895",
+    "index.html": "a6dbaa457400352daf3872eaa2e195c53ea9a830d694f5fd5a67ca02270bfe83",
+    "README.md": "f79962a24087f53b95e08b36e5a5da3d4d6aa1aed564b2ade3cce4409fb65b47",
+    "recursos.html": "4344515ba55bcd3f258e601a70d2f6eb1234cac47a13a5a7a84370b0b046d088",
     "recursos/marca/usc-azul.png": "79a4e91faca2c564b03735241fdee38e114de30bbf03d367251ac64fcf9f23aa",
     "recursos/tesis/figura-3-6.png": "a70910cd262b276618ed58239f5f0e896ce18f25433ace84b1523525d87b999d",
     "recursos/tesis/figura-6-11.png": "1be08dc2948d029c012c1cd8ccbc97d58815afefff2bf35d3c245b6aab6fac68",
@@ -120,12 +120,13 @@
   },
   "commit_fuente_base": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0",
   "revision_defensa": {
-    "fecha": "2026-12-22",
-    "principales": 46,
-    "anexos": 2,
-    "fuente_version_sha256": "2ae4abe59f19fbf99a42bbe415e985cddebeda9c83a54bbc7a885580ac2cc7bd",
-    "nota": "Revisión autorizada de orden visual y discurso: 26 láminas ajustadas, 48 en total. Figuras, tablas y resultados conservados; notas privadas excluidas. Respaldo de versión previa local.",
-    "precision": "Correcciones de redacción metodológica en diapositivas 17, 24 y 28; resultados intactos."
+    "fecha": "2026-12-24",
+    "principales": 36,
+    "anexos": 14,
+    "commit_publico_anterior": "f2a7c791dfae3d6d1502e3c061f211feb0dcd33e",
+    "fuente_version_sha256": "bdfebce0d3323cf341b1e73f8de11a69dc91a3ec6f3ea28817946a9613513e6d",
+    "nota": "Rediseño autorizado de la presentación pública compilada, sin acceder al manuscrito ni reestimar resultados; conserva 14 anexos y los recursos originales. No se publican guiones ni notas privadas.",
+    "precision": "Selección, interpretación ln(1+Y), modelos OLS/multinivel/SFA y alcance de conclusiones; compatibilidad de anclas antiguas. Pendientes metodológicos se delimitan sin inventar resultados."
   },
   "commit_fuente": "c1cea6a6bd814cfccd84d3d279c14a89194ca5c0"
 }
